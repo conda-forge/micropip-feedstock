@@ -1,5 +1,5 @@
 {% set name = "micropip" %}
-{% set version = "0.11.1" %}
+{% set version = "0.12.0" %}
 {% set python_min = "3.13" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/m/micropip/micropip-{{ version }}.tar.gz
-  sha256: 85ca3e96a7ffc63934b50d7dcc4a1875875d52b76e7ed3fe5e2bbe283e6562dc
+  url: https://files.pythonhosted.org/packages/source/m/micropip/micropip-{{ version }}.tar.gz
+  sha256: a2fa511767fab8e44b7cf7017cf35729d4a1904b962919a86bef3aedf2d79d56
 
 build:
   noarch: python
